@@ -22,4 +22,4 @@ class MyModule(HardwareInterfaceModule):
 ```
 
 If you set the `self.readWriteMode` to read, you don't need the SendDataRaw, and vice versa.
-
+The `ReadDataRaw()` method should return a boolean that states if reading was a success. I there was nothing to read, it should not count as successful.
