@@ -39,3 +39,4 @@ class MyController(ControllerModule):
 
 ## Sensor
 The function of a sensor is to read data from hardware.
+The template for a sensor would be the same as for the controller, but inherits from `SensorModule` instead of `ControllerModule`.
