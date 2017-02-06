@@ -26,3 +26,26 @@ class MyTrigger(TriggerModule):
 		return ApiResponse.Success(Dictionary[str,object](request.arguments))
 		pass
 ```
+
+If running the previous example, going to http://127.0.0.1:80/api/foo would result in:
+``` json
+{
+	"code" : 0,
+	"success" : true,
+	"data" : {
+		"foo" : "bar"
+	}
+}
+```
+
+and going to http://127.0.0.1:80/api/bar?a=b&c=d would result in:
+``` json
+{
+	"code" : 0,
+	"success" : true,
+	"data" : {
+		"a" : "b",
+		"c" : "d"
+	}
+}
+```
