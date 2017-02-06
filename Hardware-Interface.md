@@ -1,3 +1,5 @@
+The general purpose of the hardware interface is to create a standardized gateway to communicate with the hardware directly.
+
 The base file for an hardware interface is as following:
 
 ``` python
