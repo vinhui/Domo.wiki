@@ -1,0 +1,1 @@
+The function of a controller is to tell hardware to do a certain thing.
