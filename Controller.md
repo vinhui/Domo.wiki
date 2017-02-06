@@ -17,9 +17,9 @@ class MyController(ControllerModule):
 ```
 
 In the class, the following functions are available:
-* SendData(IRawDataObject)
+* SendData([[IRawDataObject]])
 * SendDataRaw(byte[])
-* ReadData(IRawDataObject)
+* ReadData([[IRawDataObject]])
 * ReadDataRaw(byte[])
 
 Both the read functions return a boolean that determines if the read was a success (e.g. there was something to read and didn't fail).
