@@ -27,4 +27,8 @@ class MyModule(ModuleBase):
 The OnEnable gets called when the module gets activated. This should be used instead of the usual constructor. This is because everything should be initialized internally at this point and if a package gets reloaded, this will be called again.
 The OnDisable gets called when the program shuts down or when a package gets unloaded. Calls to other modules might not work as you want since their OnDisable might have already be called.
 
-To manually get a reference to another module, you can call `var = self.GetModuleReference[ModuleBase](MyModuleType)`
+To manually get a reference to another module, you can do the following:
+``` python
+var = self.GetModuleReference[ModuleBase](MyModuleType)
+```
+This can be called from any module instance.
