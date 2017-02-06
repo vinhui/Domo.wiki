@@ -36,3 +36,6 @@ class MyController(ControllerModule):
     def OnDisable(self):
         pass
 ```
+
+## Sensor
+The function of a sensor is to read data from hardware.
