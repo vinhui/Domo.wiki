@@ -22,6 +22,7 @@ class MyTrigger(TriggerModule):
 		pass
 
 	def apiListenerB(self, request):
+		# this listener will loop back all the arguments given in the request
 		return ApiResponse.Success(Dictionary[str,object](request.arguments))
 		pass
 ```
