@@ -2,5 +2,4 @@
     * [[Hardware Interface]]
         * [[IRawDataObject]]
     * [[Controller & Sensor]]
-    * [[Sensor]]
     * [[Trigger]]
