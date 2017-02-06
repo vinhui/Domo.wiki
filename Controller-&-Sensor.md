@@ -1,8 +1,8 @@
 In both the controller and sensor classes are the following functions available:
-* SendData([[IRawDataObject]])
-* SendDataRaw(byte[])
-* ReadData([[IRawDataObject]])
-* ReadDataRaw(byte[])
+* self.SendData([[IRawDataObject]])
+* self.SendDataRaw(byte[])
+* self.ReadData([[IRawDataObject]])
+* self.ReadDataRaw(byte[])
 
 Both the read functions return a boolean that determines if the read was a success (e.g. there was something to read and didn't fail).
 The object that that gets passed to the read functions will be filled with data if the read was successful. For example:
