@@ -1,6 +1,6 @@
 * [[Modules]]
     * [[Hardware Interface]]
         * [[IRawDataObject]]
-    * [[Controller]]
+    * [[Controller & Sensor]]
     * [[Sensor]]
     * [[Trigger]]
