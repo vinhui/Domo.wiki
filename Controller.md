@@ -25,7 +25,12 @@ In the class, the following functions are available:
 Both the read functions return a boolean that determines if the read was a success (e.g. there was something to read and didn't fail).
 The object that that gets passed to the read functions will be filled with data if the read was successful. For example:
 ``` python
-myObj = DataObject()
+myObj = MyRawDataObject()
 self.ReadData(myObj)
+# myObj is now filled with the correct data
+
+# OR
+myObj = []
+self.ReadDataRaw(myObj)
 # myObj is now filled with the correct data
 ```
