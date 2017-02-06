@@ -17,6 +17,8 @@ self.ReadDataRaw(myObj)
 # myObj is now filled with the correct data
 ```
 
+The read/send functions might not work depending on the `HardwareInterface.readWriteMode` and you should always check if the hardware interface is initialized (`self.hardwareInterface.isInitialized`).
+
 ## Controller
 The function of a controller is to tell hardware to do a certain thing.
 This can be as simple as telling a light to turn on.
