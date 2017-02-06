@@ -7,14 +7,16 @@ In both the controller and sensor classes are the following functions available:
 Both the read functions return a boolean that determines if the read was a success (e.g. there was something to read and didn't fail).
 The object that that gets passed to the read functions will be filled with data if the read was successful. For example:
 ``` python
-myObj = MyRawDataObject()
-self.ReadData(myObj)
-# myObj is now filled with the correct data
+if self.hardwareInterface.hasDataAvailable:
+    myObj = MyRawDataObject()
+    self.ReadData(myObj)
+    # myObj is now filled with data
 
 # OR
-myObj = []
-self.ReadDataRaw(myObj)
-# myObj is now filled with the correct data
+if self.hardwareInterface.hasDataAvailable:
+    myObj = []
+    self.ReadDataRaw(myObj)
+    # myObj is now filled with data
 ```
 
 The read/send functions might not work depending on the `HardwareInterface.readWriteMode` and you should always check if the hardware interface is initialized (`self.hardwareInterface.isInitialized`).
