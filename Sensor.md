@@ -1,0 +1,1 @@
+The function of a sensor is to read data from hardware.
