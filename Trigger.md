@@ -13,7 +13,7 @@ from Domo.Modules import *
 
 class MyTrigger(TriggerModule):
 	def __init__(self):
-		ControllerTriggerModule.init(self, MySensor, MyController)
+		ControllerTriggerModule.init(self, MySensorType, MyControllerType)
 		pass
 
 	def OnEnable(self):
